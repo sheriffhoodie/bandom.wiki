@@ -1,4 +1,4 @@
-{
+`{
   entities: {
     albums: {
         1: {
@@ -95,4 +95,4 @@
     id: 57,
     username: "sheriffhoodie"
   }
-}
+}`
