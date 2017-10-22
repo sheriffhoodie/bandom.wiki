@@ -2,7 +2,7 @@
 
 * / - homepage, signup(modal)
 * /:username/feed -  feed from followed fans and artists
-* /users/:username - user profile
+* /:username - user profile
 * /:username/track/:track_title - track show
 * /:username/album/:album_title - album show
 * /:username/:album_title - update a track
