@@ -9,10 +9,11 @@
 
 ## API Endpoints
 
-### users
+### users/artists
 
 * GET /api/users - returns the user information for the User Search feature
 * POST /api/users - sign up
+* SHOW /api/users/:id - user/artist show page with info about artist
 
 ### tracks
 
